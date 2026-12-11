@@ -23,11 +23,12 @@ Import branch cache as well when appropriate. Use unique cache writer refs or se
 Pin base images and package downloads; use locked dependency resolution. For compatible toolchains, derive SOURCE_DATE_EPOCH from the source commit. BuildKit supports timestamp normalization via exporter rewrite-timestamp on supported versions; this does not fix nondeterministic compilers or mutable dependencies. Verify independent builds against the same platform manifest and filesystem contents; attestations may differ. [R5]
 
 ## Sources inspected
-- R1 https://docs.docker.com/build/cache/optimize/ — context, mounts, external caches.
-- R2 https://github.com/moby/buildkit — architecture, cache exporters, compression.
-- R3 https://github.com/moby/buildkit/blob/master/frontend/dockerfile/docs/reference.md — cache mount semantics and sharing.
-- R4 https://docs.docker.com/build/cache/backends/ — driver and backend constraints.
-- R5 https://github.com/moby/buildkit/blob/master/docs/build-repro.md — reproducibility support.
+Links to these sources are in the plugin README, under Sources.
+- R1 Docker documentation, "Optimize cache usage in builds": context, mounts, external caches.
+- R2 BuildKit project README: architecture, cache exporters, compression.
+- R3 BuildKit Dockerfile frontend reference: cache mount semantics and sharing.
+- R4 Docker documentation, "Cache storage backends": driver and backend constraints.
+- R5 BuildKit documentation, "Build reproducibility": reproducibility support.
 
 ## Additional engineering recommendations (not independently checked against live documentation in this revision)
 - Benchmark compression alternatives only when registry and runtime support them; distinguish upload bytes, download bytes, decompression and startup time. Advanced lazy-pull formats require runtime support.

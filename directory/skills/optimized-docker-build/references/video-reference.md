@@ -1,6 +1,6 @@
 # Chapter map: "Docker Image BEST Practices - From 1.1GB to 8MB"
 
-Source video: Velum Theory, https://www.youtube.com/watch?v=4EeDdXNdP-A (10:54). Watch the video for the original explanation and demonstrations.
+Source video: Velum Theory, "Docker Image BEST Practices - From 1.1GB to 8MB" (10:54). The link is in the plugin README. Watch the video for the original explanation and demonstrations.
 
 This file is not a transcript or a reconstruction of the video. It lists the chapter topics with a one-line summary in our own words, and our own guidance and examples for each topic. The workflow in `SKILL.md` maps one step to each chapter. Qualifications per chapter are in `engineering-notes.md`.
 

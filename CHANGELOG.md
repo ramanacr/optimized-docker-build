@@ -1,6 +1,11 @@
 # Changelog
 
-## Directory edition — 2026-12-11
+## Directory edition 3.2.1 — 2026-12-11
+### Changed
+- Moved all web links out of the skill references into the directory edition README (Sources section), and reworded three lint-checklist lines, after the directory policy check flagged web addresses and setting-file names.
+- Added `PRIVACY.md` and support, documentation and privacy links for the listing.
+
+## Directory edition 3.2.0 — 2026-12-11
 ### Added
 - `directory/`: an edition for the Claude plugin directory, which accepts no hooks, scripts or broad tool grants from unverified publishers. It keeps the skill, commands, agent and references. The lint script becomes `references/lint-checklist.md` (19 rules that Claude applies by reading) and the benchmark script becomes `references/benchmark-protocol.md`. `allowed-tools` and the agent's tools are limited to Read, Grep, Glob and LS. The full edition at the repository root is unchanged.
 

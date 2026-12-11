@@ -27,10 +27,10 @@ These are this project's engineering qualifications for each chapter topic, not 
 Use cache mounts for package downloads when appropriate; cache mounts are performance aids, not correctness dependencies. Consider external cache import/export in CI with isolated trust boundaries and access controls. Do not export sensitive build artifacts to shared caches. Benchmark before adopting these extensions.
 
 ## Official documentation for verification
-These links are reference pointers, not a claim of live verification in this package.
-- https://docs.docker.com/build/building/best-practices/
-- https://docs.docker.com/build/cache/optimize/
-- https://docs.docker.com/build/building/multi-stage/
-- https://docs.docker.com/build/building/secrets/
-- https://docs.docker.com/reference/dockerfile/
-- https://docs.docker.com/reference/cli/docker/container/stop/
+These pages are reference pointers, not a claim of live verification in this package. Links are in the plugin README, under Sources.
+- Docker documentation: "Building best practices"
+- Docker documentation: "Optimize cache usage in builds"
+- Docker documentation: "Multi-stage builds"
+- Docker documentation: "Build secrets"
+- Docker documentation: "Dockerfile reference"
+- Docker CLI reference: "docker container stop"

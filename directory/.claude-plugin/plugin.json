@@ -1,6 +1,6 @@
 {
   "name": "optimized-docker-build",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "description": "Audit, optimize and verify Docker builds for image size, cache reuse, security and graceful shutdown. Includes a skill with a lint checklist and a benchmark protocol, slash commands and a read-only auditor agent.",
   "author": {
     "name": "ramanacr",
