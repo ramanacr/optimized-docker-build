@@ -19,6 +19,7 @@ The workflow follows the chapter topics of the Velum Theory video "Docker Image 
 | Tests | `tests/` | Lint fixtures and a runner |
 | Icon | `assets/icon.png`, `assets/icon.svg` | 1024 px plugin icon and its SVG source |
 | Directory edition | `directory/` | Scripts-free edition for the Claude plugin directory: no hook, lint and benchmark as Markdown checklists |
+| Publishing notes | `docs/PUBLISHING-LESSONS.md` | Lessons from publishing this plugin to GitHub, an organization library and the Claude plugin directory |
 
 ## Requirements
 - Claude Code with plugin support.
