@@ -1,5 +1,9 @@
 # Changelog
 
+## Directory edition — 2026-12-11
+### Added
+- `directory/`: an edition for the Claude plugin directory, which accepts no hooks, scripts or broad tool grants from unverified publishers. It keeps the skill, commands, agent and references. The lint script becomes `references/lint-checklist.md` (19 rules that Claude applies by reading) and the benchmark script becomes `references/benchmark-protocol.md`. `allowed-tools` and the agent's tools are limited to Read, Grep, Glob and LS. The full edition at the repository root is unchanged.
+
 ## 3.2.0 — 2026-12-11
 ### Changed
 - Public release preparation. `video-reference.md` is now a chapter map with one-line summaries in our own words, a link to the video, and this project's own examples. The detailed third-party reconstruction was removed.

@@ -18,6 +18,7 @@ The workflow follows the chapter topics of the Velum Theory video "Docker Image 
 | Script | `skills/optimized-docker-build/scripts/benchmark.py` | Interleaved local benchmark; no push, prune or builder creation |
 | Tests | `tests/` | Lint fixtures and a runner |
 | Icon | `assets/icon.png`, `assets/icon.svg` | 1024 px plugin icon and its SVG source |
+| Directory edition | `directory/` | Scripts-free edition for the Claude plugin directory: no hook, lint and benchmark as Markdown checklists |
 
 ## Requirements
 - Claude Code with plugin support.
