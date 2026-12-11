@@ -1,0 +1,23 @@
+{
+  "name": "optimized-docker-build",
+  "version": "3.2.0",
+  "description": "Audit, optimize and verify Docker builds for image size, cache reuse, security and graceful shutdown. Includes a skill, slash commands, a read-only auditor agent, a Dockerfile lint hook and a local benchmark script.",
+  "author": {
+    "name": "ramanacr",
+    "email": "ramana1015@gmail.com",
+    "url": "https://github.com/ramanacr"
+  },
+  "keywords": [
+    "docker",
+    "dockerfile",
+    "buildkit",
+    "containers",
+    "image-size",
+    "security",
+    "ci"
+  ],
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "homepage": "https://github.com/ramanacr/optimized-docker-build",
+  "repository": "https://github.com/ramanacr/optimized-docker-build"
+}

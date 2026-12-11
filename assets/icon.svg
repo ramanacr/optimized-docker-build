@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- optimized-docker-build icon: a large dashed image outline shrinks into one compact, layered container; the badge marks a verified build. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1B3A"/>
+      <stop offset="1" stop-color="#14467A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#3FD0F0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3FD0F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B5F3FF"/>
+      <stop offset="1" stop-color="#6ADBF2"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2BB8DC"/>
+      <stop offset="1" stop-color="#178FB8"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F7FAA"/>
+      <stop offset="1" stop-color="#0A5F86"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <circle cx="512" cy="560" r="400" fill="url(#glow)"/>
+
+  <!-- original, oversized image: faint dashed outline -->
+  <g fill="none" stroke="#9FDFFF" stroke-opacity="0.45" stroke-width="12" stroke-dasharray="34 26" stroke-linejoin="round">
+    <path d="M512 150 L842 340 L842 720 L512 910 L182 720 L182 340 Z"/>
+    <path d="M182 340 L512 530 L842 340 M512 530 L512 910"/>
+  </g>
+
+  <!-- shrink arrows from the outline corners toward the compact container -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232 378 L300 417"/><path d="M262 434 L300 417 L289 376"/>
+    <path d="M792 378 L724 417"/><path d="M762 434 L724 417 L735 376"/>
+  </g>
+
+  <!-- compact container: isometric cube with three layer bands -->
+  <g stroke="#07243F" stroke-width="10" stroke-linejoin="round">
+    <path d="M512 340 L712 455 L512 570 L312 455 Z" fill="url(#top)"/>
+    <path d="M312 455 L512 570 L512 800 L312 685 Z" fill="url(#left)"/>
+    <path d="M512 570 L712 455 L712 685 L512 800 Z" fill="url(#right)"/>
+  </g>
+  <g fill="none" stroke="#07243F" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round">
+    <path d="M312 532 L512 647 L712 532"/>
+    <path d="M312 608 L512 723 L712 608"/>
+  </g>
+  <!-- highlight on top face -->
+  <path d="M512 372 L655 455 L512 538 L369 455 Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+  <!-- verified badge -->
+  <circle cx="770" cy="770" r="118" fill="#22C55E" stroke="#0B1B3A" stroke-width="22"/>
+  <path d="M712 772 L754 814 L834 728" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

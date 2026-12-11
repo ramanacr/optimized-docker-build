@@ -1,0 +1,4 @@
+FROM busybox:1.37
+RUN dd if=/dev/urandom of=/big bs=1M count=20
+RUN rm /big
+CMD sleep 1
