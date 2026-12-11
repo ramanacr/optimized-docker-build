@@ -19,5 +19,7 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "homepage": "https://github.com/ramanacr/optimized-docker-build",
-  "repository": "https://github.com/ramanacr/optimized-docker-build"
+  "repository": "https://github.com/ramanacr/optimized-docker-build",
+  "supportUrl": "https://github.com/ramanacr/optimized-docker-build/issues",
+  "documentationUrl": "https://github.com/ramanacr/optimized-docker-build/blob/main/directory/README.md"
 }
