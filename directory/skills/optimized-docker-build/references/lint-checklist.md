@@ -27,7 +27,7 @@ Report each confirmed finding as `file:line: severity [rule-id] message`, then g
 | `apt-cleanup` | warning | `apt-get install` without `rm -rf /var/lib/apt/lists/*` in the same `RUN`, and no apt cache mount. | Remove the lists in the same `RUN`. With a cache mount, delete `/etc/apt/apt.conf.d/docker-clean` first. |
 | `apk-apt-flag` | error | `apk add` with `--no-install-recommends`. | That is an apt option; apk rejects it. Remove it. |
 | `apk-cache` | warning | `apk add` without `--no-cache` and no apk cache mount. | Add `--no-cache`. |
-| `pipe-to-shell` | warning | `curl` or `wget` output piped to `sh` or `bash`. | Download, verify a checksum or signature, then run. |
+| `pipe-to-shell` | warning | A `RUN` sends the output of a download tool straight into a shell interpreter. | Save the file, verify a checksum or signature, then execute it. |
 | `late-delete` | info | A `RUN` that starts with `rm`. | Deleting files in a later layer does not shrink earlier layers. Delete in the `RUN` that created them. |
 | `no-user` | warning | The final stage sets no `USER`. | The container runs as root unless the base image sets a user (for example distroless `:nonroot`). Add `USER <uid>:<gid>`. |
 | `root-user` | warning | The last `USER` in the final stage is `root` or `0`. | Use a non-root numeric UID/GID. |
