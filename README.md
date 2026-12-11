@@ -59,5 +59,8 @@ python tests/run_tests.py
 - Benchmark "no_layer_cache" runs are not fully cold: cache mounts and pulled base images persist.
 - Local image size (`docker image inspect`) is uncompressed with the classic image store but compressed with the containerd image store, and differs from registry transfer size.
 
+## Privacy
+The plugin collects and sends no data. See `PRIVACY.md`.
+
 ## License
 MIT. See `LICENSE`.

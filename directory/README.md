@@ -32,5 +32,8 @@ The workflow follows the chapter topics of the Velum Theory video "Docker Image 
 - Benchmark runs with `--no-cache` are not fully cold: cache mounts and pulled base images persist.
 - Local image size is uncompressed with the classic image store but compressed with the containerd image store, and differs from registry transfer size.
 
+## Privacy
+The plugin collects and sends no data. See the privacy policy: https://github.com/ramanacr/optimized-docker-build/blob/main/PRIVACY.md
+
 ## License
 MIT. See `LICENSE`.
